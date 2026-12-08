@@ -1,0 +1,1 @@
+var e=`/assets/hero-jewellery-Niptznc3.jpg`;export{e as t};
